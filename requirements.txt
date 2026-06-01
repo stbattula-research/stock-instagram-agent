@@ -1,0 +1,9 @@
+yfinance==0.2.61
+pandas==2.2.2
+numpy==1.26.4
+anthropic==0.40.0
+Pillow==11.2.1
+matplotlib==3.9.2
+requests==2.32.3
+python-dotenv==1.0.1
+ta==0.11.0
